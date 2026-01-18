@@ -5,4 +5,4 @@
 <b>あなたの名前を入力して診断するボタンを押してください</b>
 
 [こちらのリンクから遊べます。]
-(https://rin14len.github.io/assessment/assessment.html)
+<br>(https://rin14len.github.io/assessment/assessment.html)
