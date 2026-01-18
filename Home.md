@@ -6,3 +6,7 @@
 
 [こちらのリンクから遊べます。]
 <br>(https://rin14len.github.io/assessment/assessment.html)
+
+## 診断結果
+
+[こちら](Results)
